@@ -1,0 +1,14 @@
+# Simple ML Requirements (Lightweight model, NO Jupyter)
+# Install with: pip install -r requirements-simple.txt
+
+flask==3.0.0
+flask-cors==4.0.0
+numpy==1.24.3
+pandas==2.1.3
+scikit-learn==1.3.2
+requests==2.31.0
+python-dotenv==1.0.0
+
+# This gives you a real ML model without Jupyter!
+# Use: python train_model_simple.py
+# Total size: ~150-200MB

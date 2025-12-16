@@ -1,0 +1,24 @@
+# MINIMAL REQUIREMENTS (for Mock Mode)
+# Install with: pip install -r requirements-minimal.txt
+flask==3.0.0
+flask-cors==4.0.0
+numpy==1.24.3
+
+# SIMPLE ML REQUIREMENTS (for lightweight model)
+# Uncomment to train simple model (no Jupyter needed!)
+# pandas==2.1.3
+# scikit-learn==1.3.2
+
+# FULL ML REQUIREMENTS (optional, for advanced features)
+# Only install if you need ONNX/TensorFlow models
+# onnxruntime==1.16.3
+# tensorflow==2.15.0
+# tf2onnx==1.15.1
+
+# JUPYTER (optional, for notebook training)
+# Only install if you want to use Jupyter notebooks
+# jupyter==1.0.0
+# matplotlib==3.8.2
+# seaborn==0.13.02
+requests==2.31.0
+python-dotenv==1.0.0

@@ -1,0 +1,12 @@
+# Minimal Requirements for Mock Mode (NO ML MODEL NEEDED)
+# Install with: pip install -r requirements-minimal.txt
+
+flask==3.0.0
+flask-cors==4.0.0
+numpy==1.24.3
+requests==2.31.0
+python-dotenv==1.0.0
+
+# This is all you need to run the system with mock predictions!
+# No Jupyter, no TensorFlow, no ONNX
+# Total size: ~50-100MB
